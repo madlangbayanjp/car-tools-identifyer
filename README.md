@@ -9,6 +9,10 @@ A deep-learning project using **Ultralytics YOLO (v11)** to detect and classify 
 
 - Training your own YOLO model on custom tool images  
 - Quick inference with `.pt` model files
+- Using a camera and automatically identify car tools
+
+### Link of the dataset and video demonstration
+https://drive.google.com/drive/folders/1MFbi71e0pAgy37s8k_GPIOX2IWPpKC2U?usp=sharing
   
 
 
